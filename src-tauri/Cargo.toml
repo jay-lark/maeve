@@ -1,0 +1,16 @@
+[package]
+name = "maeve"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "maeve"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+maeve-core = { path = "../crates/maeve-core" }
