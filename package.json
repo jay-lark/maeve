@@ -1,0 +1,26 @@
+{
+  "name": "maeve",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "npm@11.12.1",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "tauri": "tauri",
+    "app:dev": "tauri dev",
+    "app:build": "tauri build --target aarch64-apple-darwin",
+    "test:js": "node --test \"src/**/*.test.ts\"",
+    "test:rust": "cargo test --workspace",
+    "test": "npm run test:js && npm run test:rust"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.11.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.11.4",
+    "@types/node": "24.13.3",
+    "typescript": "7.0.2",
+    "vite": "8.1.5"
+  }
+}
