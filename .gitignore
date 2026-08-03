@@ -29,3 +29,9 @@ src-tauri/gen/
 
 # macOS
 .DS_Store
+
+# Secrets — provider API keys for the S6 spike and local runs.
+# Never commit these. Keys live in 1Password; this is only a local shuttle.
+.env
+.env.*
+!.env.example
